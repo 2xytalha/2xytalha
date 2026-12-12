@@ -12,16 +12,27 @@ Independent developer · Istanbul, Türkiye · [#buildinpublic](https://x.com/_t
 
 <table>
   <tr>
-    <td width="42%"><a href="https://github.com/2xytalha/SwipeClean"><img src="https://raw.githubusercontent.com/2xytalha/SwipeClean/main/docs/assets/banner.svg" alt="SwipeClean" width="100%"></a></td>
-    <td><b>SwipeClean</b><br>Less clutter. More life.<br><sub>SwiftUI · iOS · Open source</sub><br><a href="https://github.com/2xytalha/SwipeClean">Source</a> · <a href="https://github.com/2xytalha/SwipeClean/releases/latest">Download</a></td>
-  </tr>
-  <tr>
-    <td width="42%"><a href="https://github.com/2xytalha/Nurturia"><img src="https://raw.githubusercontent.com/2xytalha/Nurturia/main/docs/brand/readme-banner.svg" alt="Nurturia" width="100%"></a></td>
-    <td><b>Nurturia</b><br>Your digital garden.<br><sub>SwiftUI · iOS</sub><br><a href="https://github.com/2xytalha/Nurturia">Source</a> · <a href="https://github.com/2xytalha/Nurturia/releases/latest">Download</a></td>
-  </tr>
-  <tr>
-    <td width="42%"><a href="https://mervodoro.study/"><img src="https://mervodoro.study/og-image.png" alt="Mervodoro" width="100%"></a></td>
-    <td><b>Mervodoro</b><br>Stay focused. Study smarter.<br><sub>React · TypeScript · Web</sub><br><a href="https://mervodoro.study/">Open app</a></td>
+    <td align="center" width="33%">
+      <a href="https://github.com/2xytalha/SwipeClean"><img src="https://raw.githubusercontent.com/2xytalha/SwipeClean/main/sideload/icon-v0.4.jpg" alt="SwipeClean" width="96" height="96"></a><br>
+      <b>SwipeClean</b><br>
+      <sub>Less clutter. More life.</sub><br>
+      <sub>SwiftUI · iOS</sub><br>
+      <a href="https://github.com/2xytalha/SwipeClean">Source</a> · <a href="https://github.com/2xytalha/SwipeClean/releases/latest">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/2xytalha/Nurturia"><img src="https://raw.githubusercontent.com/2xytalha/Nurturia/main/docs/brand/nurturia-icon.svg" alt="Nurturia" width="96" height="96"></a><br>
+      <b>Nurturia</b><br>
+      <sub>Your digital garden.</sub><br>
+      <sub>SwiftUI · iOS</sub><br>
+      <a href="https://github.com/2xytalha/Nurturia">Source</a> · <a href="https://github.com/2xytalha/Nurturia/releases/latest">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://mervodoro.study/"><img src="assets/mervodoro-icon.svg" alt="Mervodoro" width="96" height="96"></a><br>
+      <b>Mervodoro</b><br>
+      <sub>Stay focused. Study smarter.</sub><br>
+      <sub>React · TypeScript · Web</sub><br>
+      <a href="https://mervodoro.study/">Open app</a>
+    </td>
   </tr>
 </table>
 
